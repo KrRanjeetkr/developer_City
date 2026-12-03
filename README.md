@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GIT CITY
 
 An interactive, full-stack 3D isometric pixel-art and cyberpunk metropolis that visualizes GitHub developers as buildings in a live city skyline.
@@ -40,3 +41,6 @@ PULSE_API_KEY=gc_demo_cyber_developer node pulse-watcher/index.js
 ```
 
 Edit any file in the workspace (or click **Send Test Ping** in the **Pulse Setup** modal) to light up `@cyber_developer`'s rooftop beacon in real time.
+=======
+# developer_City
+>>>>>>> 173bf08ad265a95f87e216687d0399abc880c847
