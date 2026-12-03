@@ -1,0 +1,38 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model DeveloperBuilding {
+  id                 String    @id @default(cuid())
+  githubId           String    @unique
+  username           String    @unique
+  name               String?
+  avatarUrl          String
+  bio                String?
+  totalContributions Int
+  publicRepos        Int
+  totalStars         Int
+  followers          Int
+  topLanguage        String
+  languageColor      String
+  gridX              Int
+  gridZ              Int
+  buildingHeight     Float
+  buildingWidth      Float
+  buildingTier       String
+  pulseApiKey        String?   @unique
+  lastPulseAt        DateTime?
+  activeRepo         String?
+  activeLanguage     String?
+  updatedAt          DateTime  @updatedAt
+  createdAt          DateTime  @default(now())
+
+  @@unique([gridX, gridZ])
+  @@index([username])
+  @@index([lastPulseAt])
+}
